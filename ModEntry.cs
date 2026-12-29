@@ -23,6 +23,7 @@ internal class ModEntry : SimpleMod
     internal static readonly List<Type> ShipManagerTypes = [
         typeof(AchillesShip),
         typeof(AeolusShip),
+        typeof(IcarusShip),
     ];
 
     internal static readonly IEnumerable<Type> RegisterableTypes = [

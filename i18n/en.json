@@ -1,17 +1,20 @@
 ﻿{
-    "card": {
-        "EvasionProtocol": {
-            "name": "Evasion Protocol"
-        },
-        "VersatileSystems": {
-            "name": "Versatile Systems",
-            "desc": {
-                "None": "Choose 1 <c=cardtrait>temp</c> Basic card and add it to your hand.",
-                "A": "Choose 1 <c=cardtrait>temp</c> Basic card A and add it to your hand.",
-                "B": "Choose 1 <c=cardtrait>temp</c> Basic card B and add it to your hand."
-            }
-        }
+  "card": {
+    "EvasionProtocol": {
+      "name": "Evasion Protocol"
     },
+    "VersatileSystems": {
+      "name": "Versatile Systems",
+      "desc": {
+        "None": "Choose 1 <c=cardtrait>temp</c> Basic card and add it to your hand.",
+        "A": "Choose 1 <c=cardtrait>temp</c> Basic card A and add it to your hand.",
+        "B": "Choose 1 <c=cardtrait>temp</c> Basic card B and add it to your hand."
+      }
+    },
+    "HeatDispersal": {
+      "name": "Heat Dispersal"
+    }
+  },
     "artifact": {
         "PredictiveAutopilot": {
             "name": "PREDICTIVE AUTOPILOT",
@@ -45,9 +48,13 @@
             "name": "Aeolus",
             "desc": "A light interceptor with a built-in autopilot. It's fragile, but enemy shots can go through its wings."
         },
-        "Achilles": {
-            "name": "Achilles",
-            "desc": "A multi-purpose cutter with an adaptive, experimental flight computer."
-        }
+      "Achilles": {
+        "name": "Achilles",
+        "desc": "A multi-purpose cutter with an adaptive, experimental flight computer."
+      },
+      "Icarus": {
+        "name": "Icarus",
+        "desc": "Placeholder"
+      }
     }
 }
