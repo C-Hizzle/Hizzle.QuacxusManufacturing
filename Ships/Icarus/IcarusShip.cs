@@ -17,7 +17,8 @@ internal sealed class IcarusShip : IRegisterable
     ];
 
     private static readonly List<Type> CardTypes = [
-        typeof (HeatDispersal)
+        typeof (HeatDispersal),
+        typeof (DisposableHeaksink),
     ];
 
     private static readonly List<Type> RegisterableTypes = [
@@ -110,6 +111,7 @@ internal sealed class IcarusShip : IRegisterable
                     new CannonColorless(),
                     new DodgeColorless(),
                     new BasicShieldColorless(),
+                    new DisposableHeaksink(),
                 ],
             },
             UnderChassisSprite = helper.Content.Sprites.RegisterSprite(package.PackageRoot.GetRelativeFile("assets/Ship/Icarus/Icarus_Chassis.png")).Sprite,

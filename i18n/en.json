@@ -13,6 +13,9 @@
     },
     "HeatDispersal": {
       "name": "Heat Dispersal"
+    },
+    "DisposableHeatsink": {
+      "name": "Disposable Heatsink"
     }
   },
     "artifact": {

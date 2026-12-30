@@ -6,6 +6,7 @@ using System;
 using System.Collections.Generic;
 using System.Collections.Immutable;
 using System.Linq;
+using HizzleShipMod.Midrow;
 using Shockah.Kokoro;
 using TheJazMaster.MoreDifficulties;
 
@@ -26,8 +27,13 @@ internal class ModEntry : SimpleMod
         typeof(IcarusShip),
     ];
 
+    internal static readonly List<Type> MidrowTypes = [
+        typeof(MidrowHeatsink),
+    ];
+
     internal static readonly IEnumerable<Type> RegisterableTypes = [
         .. ShipManagerTypes,
+        .. MidrowTypes,
     ];
 
     public ModEntry(IPluginPackage<IModManifest> package, IModHelper helper, ILogger logger) : base(package, helper, logger)
