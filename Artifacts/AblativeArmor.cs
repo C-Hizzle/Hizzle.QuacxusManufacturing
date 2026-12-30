@@ -37,7 +37,7 @@ public class AblativeArmor : Artifact, IRegisterable
     {
         if (!activated)
         {
-            combat.Queue(new AHeal
+            combat.QueueImmediate(new AHeal
             {
                 targetPlayer = true,
                 healAmount = 1,

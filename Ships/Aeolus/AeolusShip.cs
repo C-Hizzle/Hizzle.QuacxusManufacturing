@@ -32,7 +32,7 @@ internal sealed class AeolusShip : IRegisterable
 	{
         ShipDeck = helper.Content.Decks.RegisterDeck("Aeolus", new()
         {
-            Definition = new() { color = new("d5d5d5"), titleColor = Colors.black },
+            Definition = new() { color = new("ff9c5f"), titleColor = Colors.black },
             DefaultCardArt = StableSpr.cards_colorless,
             BorderSprite = helper.Content.Sprites.RegisterSprite(package.PackageRoot.GetRelativeFile("assets/Frame/Aeolus_Frame.png")).Sprite,
             Name = ModEntry.Instance.AnyLocalizations.Bind(["Ship", "Aeolus", "Name"]).Localize,
