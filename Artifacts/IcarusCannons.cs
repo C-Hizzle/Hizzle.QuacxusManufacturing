@@ -1,7 +1,8 @@
-﻿using System.Collections.Generic;
-using System.Reflection;
+﻿using HizzleShipMod.Cards;
 using Nanoray.PluginManager;
 using Nickel;
+using System.Collections.Generic;
+using System.Reflection;
 
 namespace HizzleShipMod.Artifacts;
 
@@ -34,15 +35,28 @@ public class IcarusCannons : Artifact, IRegisterable
             {
                 targetPlayer = true,
                 status = Status.heat,
-                statusAmount = 1
+                statusAmount = 1,
+                artifactPulse = Key()
             });
             count = 0;
         }
     }
+    public override void OnCombatStart(State state, Combat combat)
+    {
+        combat.Queue(new AAddCard
+        {
+            card = new HeatDispersal(),
+            destination = CardDestination.Hand
+        });
+    }
     public override List<Tooltip>? GetExtraTooltips()
     {
-        List<Tooltip> list = new List<Tooltip>();
-        list.Add(new TTGlossary("status.heat"));
-        return list;
+        return new List<Tooltip>
+        {
+            new TTCard
+            {
+                card = new HeatDispersal()
+            }
+        };
     }
 }

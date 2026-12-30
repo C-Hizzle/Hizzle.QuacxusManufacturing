@@ -30,7 +30,7 @@ public class StreamlinedControls : Artifact, IRegisterable
     {
         if (card is VersatileSystems)
         {
-            combat.Queue(new AStatus { targetPlayer = true, mode = AStatusMode.Add, status = Status.drawNextTurn, statusAmount = 1 });
+            combat.Queue(new AStatus { targetPlayer = true, mode = AStatusMode.Add, status = Status.drawNextTurn, statusAmount = 1, artifactPulse = Key() });
         }
     }
 }

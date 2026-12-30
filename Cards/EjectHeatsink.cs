@@ -6,7 +6,7 @@ using HizzleShipMod.Midrow;
 
 namespace HizzleShipMod.Cards;
 
-internal sealed class DisposableHeaksink : Card, IRegisterable
+internal sealed class EjectHeatsink : Card, IRegisterable
 {
     public static void Register(IPluginPackage<IModManifest> package, IModHelper helper)
     {
@@ -20,10 +20,9 @@ internal sealed class DisposableHeaksink : Card, IRegisterable
                 dontOffer = true,
             },
             Art = helper.Content.Sprites.RegisterSprite(package.PackageRoot.GetRelativeFile("assets/Cards/HeatSink.png")).Sprite,
-            Name = ModEntry.Instance.AnyLocalizations.Bind(["card", "DisposableHeatsink", "name"]).Localize,
+            Name = ModEntry.Instance.AnyLocalizations.Bind(["card", "EjectHeatsink", "name"]).Localize,
         });
     }
-
     public override List<CardAction> GetActions(State s, Combat c)
     {
         return new List<CardAction>
@@ -44,7 +43,6 @@ internal sealed class DisposableHeaksink : Card, IRegisterable
             }
         };
     }
-
     public override CardData GetData(State state)
     {
         return new() { cost = 0, retain = true, temporary = true, exhaust = true };

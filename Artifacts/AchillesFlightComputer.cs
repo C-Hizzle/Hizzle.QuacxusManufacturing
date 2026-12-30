@@ -39,7 +39,8 @@ public class AchillesFlightComputer : Artifact, IRegisterable
         {
             combat.Queue(new AEnergy
             {
-                changeAmount = 1
+                changeAmount = 1,
+                artifactPulse = Key()
             });
             activated = true;
         }

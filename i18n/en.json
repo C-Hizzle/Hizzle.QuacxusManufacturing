@@ -14,8 +14,8 @@
     "HeatDispersal": {
       "name": "Heat Dispersal"
     },
-    "DisposableHeatsink": {
-      "name": "Disposable Heatsink"
+    "EjectHeatsink": {
+      "name": "Eject Heatsink"
     }
   },
     "artifact": {
@@ -46,18 +46,24 @@
             "desc": "Basic Cards gain 1 additional damage, <c=status>shield</c>, <c=status>evade</c>, or <c=status>droneshift</c>, depending on the card."
         }
     },
-    "Ship": {
-        "Aeolus": {
-            "name": "Aeolus",
-            "desc": "A light interceptor with a built-in autopilot. It's fragile, but enemy shots can go through its wings."
-        },
-      "Achilles": {
-        "name": "Achilles",
-        "desc": "A multi-purpose cutter with an adaptive, experimental flight computer."
-      },
-      "Icarus": {
-        "name": "Icarus",
-        "desc": "Placeholder"
-      }
+  "Ship": {
+    "Aeolus": {
+      "name": "Aeolus",
+      "desc": "A light interceptor with a built-in autopilot. It's fragile, but enemy shots can go through its wings."
+    },
+    "Achilles": {
+      "name": "Achilles",
+      "desc": "A multi-purpose cutter with an adaptive, experimental flight computer."
+    },
+    "Icarus": {
+      "name": "Icarus",
+      "desc": "A heavy gunship with two overcharged cannons that generate heat. Warrenty void if flown near stars."
     }
+  },
+  "midrow": {
+    "MidrowHeatsink": {
+      "name": "Ejected Heatsink",
+      "desc": "Will block one attack before being destroyed. A true hot potato."
+    }
+  }
 }
