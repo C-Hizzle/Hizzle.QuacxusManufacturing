@@ -41,10 +41,25 @@
                 "Each time <c=card>Versatile Systems</c> is played, draw 1 extra card next turn."
             ]
         },
-        "OptimizedPowerDistributor": {
-            "name": "OPTIMIZED POWER DISTRIBUTOR",
-            "desc": "Basic Cards gain 1 additional damage, <c=status>shield</c>, <c=status>evade</c>, or <c=status>droneshift</c>, depending on the card."
-        }
+      "OptimizedPowerDistributor": {
+        "name": "OPTIMIZED POWER DISTRIBUTOR",
+        "desc": "Basic Cards gain 1 additional damage, <c=status>shield</c>, <c=status>evade</c>, or <c=status>droneshift</c>, depending on the card."
+      },
+      "IcarusCannons": {
+        "name": "ICARUS CANNONS",
+        "desc": "You have 2 cannons. <c=downside>After each attack, gain 1 Heat</c>. At the start of combat, adds 1 <c=card>Heat Dispersal</c> to your hand. "
+      },
+      "AblativeArmor": {
+        "name": "ABLATIVE ARMOR",
+        "desc": [
+          "(Icarus-exclusive artifact!)",
+          "Once per combat, when you lose hull due to <c=downside>overheating</c>, <c=hull>heal 1</c>."
+        ]
+      },
+      "DisposableHeatsink": {
+        "name": "DISPOSABLE HEATSINK",
+        "desc": "At the start of combat, adds 1 <c=card>Eject Heatsink</c> to your deck."
+      }
     },
   "Ship": {
     "Aeolus": {
@@ -63,7 +78,7 @@
   "midrow": {
     "MidrowHeatsink": {
       "name": "Ejected Heatsink",
-      "desc": "Will block one attack before being destroyed. A true hot potato."
+      "desc": "Will block one attack before being destroyed. It's hot but not a potato."
     }
   }
 }

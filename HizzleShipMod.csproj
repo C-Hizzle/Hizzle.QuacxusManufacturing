@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 	<PropertyGroup>
-		<RootNamespace>HizzleShipMod</RootNamespace>
-		<Version>0.2.0</Version>
+		<RootNamespace>QuacxusManufacturing</RootNamespace>
+		<Version>0.3.0</Version>
 		<IncludedModProjectPaths>i18n;assets</IncludedModProjectPaths>
 		<ModLoaderPath>C:\Program Files (x86)\Steam\steamapps\common\Cobalt Core\Nickel</ModLoaderPath>
 

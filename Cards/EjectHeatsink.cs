@@ -19,7 +19,7 @@ internal sealed class EjectHeatsink : Card, IRegisterable
                 rarity = Rarity.common,
                 dontOffer = true,
             },
-            Art = helper.Content.Sprites.RegisterSprite(package.PackageRoot.GetRelativeFile("assets/Cards/HeatSink.png")).Sprite,
+            Art = helper.Content.Sprites.RegisterSprite(package.PackageRoot.GetRelativeFile("assets/Cards/EjectSinkCard.png")).Sprite,
             Name = ModEntry.Instance.AnyLocalizations.Bind(["card", "EjectHeatsink", "name"]).Localize,
         });
     }
